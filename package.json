@@ -1,20 +1,22 @@
 {
   "name": "node",
   "version": "1.0.0",
-  "description": "Abdinaasir Ali Farah",
-  "main": "node.js",
+  "description": "daqar",
+  "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "engcuuke9262-alt"
+    "url": "daqar12"
   },
-  "author": "Abdinaasir Ali Farah",
+  "author": "daqar",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
     "mangodb": "^1.0.0",
-    "mongodb": "^7.0.0"
+    "mongodb": "^7.0.0",
+    "mongoose": "^7.8.7"
   }
 }
